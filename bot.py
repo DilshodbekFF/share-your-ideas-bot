@@ -7,7 +7,7 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from aiohttp import web
 
 # Render muhitidan tokenni o'qiydi, agar topmasa, qo'lda kiritilganini oladi
-BOT_TOKEN = os.getenv("BOT_TOKEN", "BU_YERGA_BOTFATHER_DAN_OLGAN_TOKENINGIZNI_QOYING")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9233246414:AAHY9f_SwJS2VuoK5vcfiZJ8fSfSkWgq07Q")
 
 FACTS = [
     "🐙 Ahtapotlarning 3 ta yuragi va ko'k qoni bor.",
